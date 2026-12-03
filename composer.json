@@ -1,7 +1,7 @@
 {
     "name": "opencontent/weather-ls",
-    "description": "OpenContent Weather Datatype",
-    "type": "ezpublish-legacy-extension",
+    "description": "OpenContent Weather Datatype Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "weather"
     }
 }
